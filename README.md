@@ -1,5 +1,7 @@
-# Belajar Spring Dasar
+# Jenkins Pipeline Learning
 
-by Programmer Zaman Now
+A Spring Boot sample application used to learn Jenkins pipelines. The
+`Jenkinsfile` at the repository root defines the pipeline; the app builds
+with the Maven wrapper (`./mvnw`).
 
-# Trigger jenkins 1
+Learning material follows Programmer Zaman Now tutorials.
