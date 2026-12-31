@@ -3,5 +3,8 @@ updates:
   - package-ecosystem: "maven"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: weekly
     open-pull-requests-limit: 5
+    day: monday
+    time: "02:00"
+    timezone: Asia/Jakarta
