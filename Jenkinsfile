@@ -169,7 +169,6 @@ def printParameters() {
     echo "Your description is ${params.DESCRIPTION}"
     echo "Your social media is ${params.SOCIAL_MEDIA}"
     echo "Need to deploy: ${params.DEPLOY}"
-    echo "Your secret is ${params.SECRET}!"
 }
 
 def printEnvironmentInfo() {
@@ -177,8 +176,7 @@ def printEnvironmentInfo() {
     echo "Start Job: ${env.JOB_NAME}"
     echo "Start Build: ${env.BUILD_NUMBER}"
     echo "Branch Name: ${env.BRANCH_NAME}"
-    echo "APP Username: ${APP_USR}"
-    sh 'echo "APP Password: $APP_PSW" > "rahasia.txt"'
+    echo "APP credentials are set: ${APP_USR ? 'yes' : 'no'}"
 }
 
 def writeJSONFile() {
